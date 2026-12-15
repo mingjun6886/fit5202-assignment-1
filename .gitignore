@@ -1,0 +1,6 @@
+.DS_Store
+*.csv
+*.xlsx
+*.json
+!A1_template.ipynb
+.ipynb_checkpoints/
